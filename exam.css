@@ -21,6 +21,8 @@ body {
     background-color: var(--background-color);
     font-family: var(--font-family);
     color: var(--text-color);
+    margin: 0;
+    padding: 20px;
 }
 main{
     width: 50%;
@@ -64,4 +66,36 @@ main button:hover{
 }
 .result {
     display: none;
+}
+
+/* Responsive*/
+
+/* Tablets */
+@media (max-width: 992px) {
+    main {
+        width: 70%;
+        padding: 30px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    body {
+        height: auto;
+        display: flex;
+        height: 100vh;
+        justify-content: center;
+        align-items: center;
+        padding: 15px;
+    }
+    main {
+        width: 100%;
+        padding: 20px;
+    }
+    .options {
+        padding: 15px;
+    }
+    main button {
+        width: 100%;
+    }
 }
